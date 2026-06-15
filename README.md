@@ -2,7 +2,7 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/laeter/SwarmCog-osu-skin?label=Latest%20Release&color=ff69b4)](https://github.com/laeter/SwarmCog-osu-skin/releases/latest)
 
-A custom osu! skin collection blending aesthetics from amazing base skins, now featuring a highly-polished animated Cyber-Glass health bar.
+A personalized custom osu! skin collection blending aesthetics from amazing base skins, now featuring a highly-polished animated Cyber-Glass health bar.
 
 ## 🚀 Latest Version: SwarmCog v2
 **[Download SwarmCog v2 from Releases](https://github.com/laeter/SwarmCog-osu-skin/releases/latest)**
