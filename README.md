@@ -9,6 +9,8 @@ A personalized custom osu! skin collection blending aesthetics from amazing base
 
 *v3 updates the **SwarmCog Glass (Laet)** variant with updated glassline followpoints, an overhauled osu!(lazer) HUD layout, and cleaned-up `skin.ini` metadata.*
 
+> **Upcoming Overhaul:** For the next overhaul pack, certain elements will be removed in future releases to work smoothly with osu!(lazer), and the pack will be updated to reflect that.
+
 ### SwarmCog v2 Pack
 **[Download SwarmCog v2 Pack from Releases](https://github.com/laeter/SwarmCog-osu-skin/releases/tag/v2.0)**
 
