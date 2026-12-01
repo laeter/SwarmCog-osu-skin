@@ -4,8 +4,13 @@
 
 A personalized custom osu! skin collection blending aesthetics from amazing base skins, now featuring a highly-polished animated Cyber-Glass health bar.
 
-## 🚀 Latest Version: SwarmCog v2 Pack
-**[Download SwarmCog v2 from Releases](https://github.com/laeter/SwarmCog-osu-skin/releases/latest)**
+## 🚀 Latest Version: SwarmCog v3
+**[Download SwarmCog v3 from Releases](https://github.com/laeter/SwarmCog-osu-skin/releases/latest)**
+
+*v3 updates the **SwarmCog Glass (Laet)** variant with updated glassline followpoints, an overhauled osu!(lazer) HUD layout, and cleaned-up `skin.ini` metadata.*
+
+### SwarmCog v2 Pack
+**[Download SwarmCog v2 Pack from Releases](https://github.com/laeter/SwarmCog-osu-skin/releases/tag/v2.0)**
 
 *v2 features a completely overhauled, 30-frame animated 'Cyber-Glass' flowing liquid health bar perfectly tucked into a frosted glass track.*
 
